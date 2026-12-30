@@ -1,0 +1,15 @@
+# Web framework
+fastapi>=0.110
+uvicorn[standard]>=0.29        # includes WebSocket support
+python-multipart>=0.0.9        # file uploads
+pydantic-settings>=2.2         # configuration
+
+# Computer vision and deep learning
+opencv-python>=4.8,<5          # YuNet is validated by OpenCV on 4.x; 5.x is a new major release not validated here
+numpy>=1.26
+pillow>=10.0
+torch>=2.5                     # the checkpoint was saved with a recent PyTorch
+torchvision>=0.20
+
+# Only used by scripts/test_client.py
+requests>=2.31

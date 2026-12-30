@@ -1,0 +1,63 @@
+{
+  "checkpoint": "/content/drive/MyDrive/Face Mask Detection Project/models/best_model.pth",
+  "checkpoint_sha256": "18fb2984b7a3fbc211db0d48c72691cfbdee6f7b62f95f6081e4be5a13dca704",
+  "checkpoint_epoch": 35,
+  "validation_loss_at_checkpoint": 0.025410838258280284,
+  "validation_accuracy_at_checkpoint": 0.9900221729490022,
+  "test_images": 903,
+  "correct_predictions": 900,
+  "test_loss": 0.008430271928438041,
+  "test_accuracy": 0.9966777408637874,
+  "macro_precision": 0.996677570459035,
+  "macro_recall": 0.9966812865497076,
+  "macro_f1": 0.9966775766628592,
+  "weighted_precision": 0.9966777285179711,
+  "weighted_recall": 0.9966777408637874,
+  "weighted_f1": 0.9966758920829658,
+  "per_class": {
+    "with_mask": {
+      "precision": 0.9967105263157895,
+      "recall": 0.9967105263157895,
+      "f1_score": 0.9967105263157895,
+      "support": 304
+    },
+    "without_mask": {
+      "precision": 0.9966555183946488,
+      "recall": 0.9933333333333333,
+      "f1_score": 0.994991652754591,
+      "support": 300
+    },
+    "mask_weared_incorrect": {
+      "precision": 0.9966666666666667,
+      "recall": 1.0,
+      "f1_score": 0.998330550918197,
+      "support": 299
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "with_mask",
+      "without_mask",
+      "mask_weared_incorrect"
+    ],
+    "rows": "true class",
+    "columns": "predicted class",
+    "values": [
+      [
+        303,
+        1,
+        0
+      ],
+      [
+        1,
+        298,
+        1
+      ],
+      [
+        0,
+        0,
+        299
+      ]
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+,pred_with_mask,pred_without_mask,pred_mask_weared_incorrect
+true_with_mask,303,1,0
+true_without_mask,1,298,1
+true_mask_weared_incorrect,0,0,299
